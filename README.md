@@ -1,8 +1,8 @@
-# Hi, I'm Georgios
+# Hi, I'm Georgios 👋
 
 I work with programming languages, web technologies and engineering software.
 
-## Skills
+## 🛠️ Skills
 
 <table>
   <tr>
@@ -55,11 +55,15 @@ I work with programming languages, web technologies and engineering software.
   </tr>
 </table>
 
-## Current focus
+## 🚀 Current focus
 
-- **Personal website:** designing and building my own site
-- **C++ and Python:** extending my programming skills in both languages
+- 🔭 **Personal website:** designing and building my own site
+- 🌱 **C++ and Python:** extending my programming skills in both languages
 
-## Contact
+## 📊 Most used languages
+
+![Most used languages in my public GitHub repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=StGeorgios&layout=compact&theme=radical)
+
+## 🌐 Contact
 
 Connect with me on [LinkedIn](https://www.linkedin.com/in/st-georgios/).
