@@ -60,7 +60,7 @@ I work with programming languages, web technologies and engineering software.
 - 🔭 **Personal website:** designing and building my own site
 - 🌱 **C++ and Python:** extending my programming skills in both languages
 
-## 📊 Most used languages
+## 📊 GitHub stats
 
 ![Most used languages in my public GitHub repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=StGeorgios&layout=compact&theme=radical)
 
