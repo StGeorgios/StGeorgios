@@ -1,36 +1,69 @@
-# Hi there 👋
+# Hi, I'm Georgios 👋
 
-Welcome to my GitHub profile!  
+I work with programming languages, web technologies and engineering software.
 
-## 🚀 About Me
-- 🔭 I’m currently working on my personal website  
-- 🌱 I’m learning C++ and Python at the moment
-- ⚡ In my free time I run, read and play video games
+## 🛠️ Skills
 
----
+<table>
+  <tr>
+    <th align="left" colspan="3">Programming</th>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="" width="40" height="40"><br>
+      C
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="" width="40" height="40"><br>
+      C++<br><sub>learning</sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="" width="40" height="40"><br>
+      Python<br><sub>learning</sub>
+    </td>
+  </tr>
+  <tr>
+    <th align="left" colspan="3">Web</th>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="" width="40" height="40"><br>
+      HTML
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="" width="40" height="40"><br>
+      CSS
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="" width="40" height="40"><br>
+      PHP
+    </td>
+  </tr>
+  <tr>
+    <th align="left" colspan="3">Engineering</th>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="" width="40" height="40"><br>
+      MATLAB
+    </td>
+    <td align="center" width="100">
+      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/labview/labview-original.svg" alt="" width="40" height="40"><br>
+      LabVIEW
+    </td>
+    <td></td>
+  </tr>
+</table>
 
-## 🛠️ Language and tools
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="50" height="50"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="50" height="50"/>
-  <img src="assets/matlab.png" alt="MATLAB" width="50" height="50"/>
-  <img src="assets/labview.png" alt="LabVIEW" width="50" height="50"/>
-</p>
+## 🚀 Current focus
 
+- 🔭 **Personal website:** designing and building my own site
+- 🌱 **C++ and Python:** extending my programming skills in both languages
 
----
+## 📊 GitHub stats
 
-## 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=StGeorgios&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=StGeorgios&layout=compact&theme=radical)
+![Most used languages in my public GitHub repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=StGeorgios&layout=compact&theme=radical)
 
----
+## 🌐 Contact
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/st-georgios/)
-
-
+Connect with me on [LinkedIn](https://www.linkedin.com/in/st-georgios/).
